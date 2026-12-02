@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>24 Rätsel</title>
+  <meta name="description" content="Ein digitaler Rätsel-Adventskalender mit 24 Türchen.">
+  <meta name="theme-color" content="#0b1026">
+  <meta name="color-scheme" content="dark">
+  <meta name="darkreader-lock">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Gloock&family=Hanken+Grotesk:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="vorschau" hidden>
+    <label>Testdatum: <output id="testAnzeige" for="testTag"></output>
+      <input type="range" id="testTag" min="0" max="24" step="1"></label>
+    <button type="button" id="zuruecksetzen" class="knopf zweit">Zurücksetzen</button>
+  </div>
+
+  <header>
+    <p id="name" class="klein"></p>
+    <h1 id="titel">24 Rätsel</h1>
+    <p id="status"></p>
+    <p id="zaehler" class="klein"></p>
+  </header>
+
+  <main>
+    <p id="hinweis" role="status"></p>
+    <div id="raster"></div>
+  </main>
+
+  <footer><p id="von" class="klein"></p></footer>
+
+  <dialog id="karte"><div id="karteInhalt"></div></dialog>
+
+  <noscript><p class="klein">Für den Kalender braucht deine Seite JavaScript.</p></noscript>
+  <script src="days.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
